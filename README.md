@@ -10,8 +10,8 @@ Designing everything so tightly together allows me to maintain space on the boar
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?github=https://github.com/Sheep26/Hackclub-Advent-Day-6)
 
 ## BOM
-
-This excludes coupons or special offers
+PCB Manufacturing (5pcs): $2.00  
+This includes a JLCPCB special offer but every gets it and it's enabled by default
 
 ## Screenshots
 ![Schematic](assets/schematic.png)
